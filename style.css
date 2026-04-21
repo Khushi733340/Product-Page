@@ -1,0 +1,153 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+.container{
+    width: 100%;
+    min-height: 100vh;
+    background: #d0eaff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.product{
+    width: 90%;
+    max-width: 900px;
+    display: flex;
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* IMAGE */
+.gallery{
+    flex: 1;
+    background: #241e20;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.gallery img{
+    width: 80%;
+}
+
+/* DETAILS */
+.details{
+    flex: 1;
+    padding: 40px;
+    font-size: 14px;
+    color: #555;
+}
+
+.details h1{
+    font-size: 28px;
+    color: #333;
+}
+
+.details h2{
+    font-size: 24px;
+    margin: 10px 0;
+}
+
+.details h3{
+    color: green;
+    margin-bottom: 15px;
+}
+
+/* SIZE */
+.size-select{
+    display: flex;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.size-select p{
+    margin-right: 10px;
+}
+
+.size-select input{
+    display: none;
+}
+
+.size-select span{
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+.size-select input:checked + span{
+    color: blue;
+    font-weight: bold;
+}
+
+/* COLOR */
+.color-select{
+    display: flex;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.color-select p{
+    margin-right: 10px;
+}
+
+.color-select input{
+    display: none;
+}
+
+.color-select span{
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    display: inline-block;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+.color-1{ background: red; }
+.color-2{ background: green; }
+.color-3{ background: blue; }
+.color-4{ background: pink; }
+
+.color-select input:checked + span{
+    transform: scale(0.8);
+    box-shadow: 0 0 0 3px #000;
+}
+
+/* BUTTON */
+button{
+    width: 100%;
+    padding: 12px;
+    background: #553ff0;
+    color: #fff;
+    border: none;
+    border-radius: 25px;
+    margin-top: 30px;
+    cursor: pointer;
+}
+
+/* CONTROLS */
+.controls{
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+}
+
+.btn{
+    width: 10px;
+    height: 10px;
+    background: #aaa;
+    border-radius: 50%;
+    display: block;
+    margin: 5px;
+    cursor: pointer;
+}
+
+.btn.active{
+    background: #fff;
+}
